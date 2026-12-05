@@ -1,0 +1,32 @@
+[
+  {
+    "codigo": "S01",
+    "nombre": "Samsung Galaxy S24",
+    "precioBase": 850000.0,
+    "stock": 10,
+    "estado": "DISPONIBLE",
+    "tipo": "SMARTPHONE",
+    "almacenamientoGB": 256,
+    "sistemaOperativo": "ANDROID"
+  },
+  {
+    "codigo": "N01",
+    "nombre": "Lenovo ThinkPad",
+    "precioBase": 950000.0,
+    "stock": 8,
+    "estado": "DISPONIBLE",
+    "tipo": "NOTEBOOK",
+    "ramGB": 16,
+    "usoRecomendado": "OFICINA"
+  },
+  {
+    "codigo": "P01",
+    "nombre": "Mouse Logitech G502",
+    "precioBase": 75000.0,
+    "stock": 25,
+    "estado": "DISPONIBLE",
+    "tipo": "PERIFERICO",
+    "tipoConexion": "USB",
+    "esGamer": true
+  }
+]

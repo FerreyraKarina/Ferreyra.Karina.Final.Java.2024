@@ -1,0 +1,10 @@
+==========================================================================
+   TIENDA ELECTRÓNICA - REPORTE DE INVENTARIO FILTRADO
+   Criterio aplicado: Solo Notebooks en Stock
+   Fecha de emisión: 04/12/2026 14:59 | Cantidad de ítems: 2
+==========================================================================
+
+• modelo.Notebook@12aee | Uso: OFICINA | RAM: 16GB
+• modelo.Notebook@12aef | Uso: GAMING | RAM: 16GB
+
+==========================================================================

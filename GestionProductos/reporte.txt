@@ -1,0 +1,11 @@
+==========================================================================
+   TIENDA ELECTRÓNICA - REPORTE DE INVENTARIO FILTRADO
+   Criterio aplicado: Todos
+   Fecha de emisión: 05/12/2026 16:56 | Cantidad de ítems: 3
+==========================================================================
+
+• [S01] Samsung Galaxy S24 | Base: $850000,00 | Final: $1028500,00 | Stock: 10 | Estado: DISPONIBLE | SO: ANDROID | Almacenamiento: 256GB
+• [N01] Lenovo ThinkPad | Base: $950000,00 | Final: $99750,00 | Stock: 8 | Estado: DISPONIBLE | Uso: OFICINA | RAM: 16GB
+• [P01] Mouse Logitech G502 | Base: $75000,00 | Final: $95287,50 | Stock: 25 | Estado: DISPONIBLE | Conexión: USB | Gamer: Sí
+
+==========================================================================
